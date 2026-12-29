@@ -1965,6 +1965,22 @@ class QuotationSupplier(ModelSQL, ModelView):
         'Category')
     supplier = fields.Many2One('party.party', 'Supplier')
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.category:
+            parts.append(self.category.rec_name)
+        if self.design:
+            parts.append(self.design.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('category.rec_name', *clause[1:]),
+            ('design.rec_name', *clause[1:]),
+            ]
+
 
 class QuotationLine(ModelSQL, ModelView):
     """  Quotation Line """
@@ -2184,6 +2200,18 @@ class DesignLine(sequence_ordered(), ModelSQL, ModelView):
     def get_currency(self, name=None):
         return self.quotation.design.currency
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.category:
+            parts.append(self.category.rec_name)
+        if self.quantity is not None:
+            parts.append(str(self.quantity))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('category.rec_name', *clause[1:])]
+
 
 class DesignAttribute(sequence_ordered(), ModelSQL, ModelView):
     'Design Attribute'
@@ -2236,3 +2264,21 @@ class DesignAttribute(sequence_ordered(), ModelSQL, ModelView):
             return []
         res = [x.id for x in self.property.childs]
         return res
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.property:
+            parts.append(self.property.rec_name)
+        if self.option:
+            parts.append(self.option.rec_name)
+        if self.number is not None:
+            parts.append(str(self.number))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('property.rec_name', *clause[1:]),
+            ('option.rec_name', *clause[1:]),
+            ]
