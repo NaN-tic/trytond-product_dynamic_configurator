@@ -795,3 +795,55 @@ msgstr "Borrador"
 msgctxt "view:configurator.property:"
 msgid "Descriptions"
 msgstr "Descripciones"
+
+msgctxt "field:configurator.property,parent_bom:"
+msgid "Parent BOM"
+msgstr "Lista de materiales superior"
+
+msgctxt "model:configurator.design,string:"
+msgid "Configurator Design"
+msgstr "Diseño"
+
+msgctxt "model:configurator.design.attribute,string:"
+msgid "Configurator Design Attribute"
+msgstr "Atributo de diseño"
+
+msgctxt "model:configurator.design.line,string:"
+msgid "Configurator Design Line"
+msgstr "Línea de diseño"
+
+msgctxt "model:configurator.jinja_template,string:"
+msgid "Configurator Jinja Template"
+msgstr "Plantilla Jinja"
+
+msgctxt "model:configurator.object,string:"
+msgid "Configurator Object"
+msgstr "Objeto creado"
+
+msgctxt "model:configurator.property,string:"
+msgid "Configurator Property"
+msgstr "Propiedad"
+
+msgctxt "model:configurator.property.price_category,string:"
+msgid "Configurator Property Price Category"
+msgstr "Categoría de precio"
+
+msgctxt "model:configurator.property.quotation_category,string:"
+msgid "Configurator Property Quotation Category"
+msgstr "Categoría de precio"
+
+msgctxt "model:configurator.quotation.line,string:"
+msgid "Configurator Quotation Line"
+msgstr "Línea de presupuesto del configurador"
+
+msgctxt "model:configurator.quotation.supplier,string:"
+msgid "Configurator Quotation Supplier"
+msgstr "Proveedor del presupuesto del configurador"
+
+msgctxt "model:jinja_template-jinja_template_macro,string:"
+msgid "Jinja Template - Jinja Template Macro"
+msgstr "Plantilla Jinja - Macros de plantilla Jinja"
+
+msgctxt "model:product_supplier.ipnr,string:"
+msgid "Product Supplier Ipnr"
+msgstr "IPNR del proveedor del producto"
