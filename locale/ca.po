@@ -795,3 +795,55 @@ msgstr "Esborrany"
 msgctxt "view:configurator.property:"
 msgid "Descriptions"
 msgstr "Descriptions"
+
+msgctxt "field:configurator.property,parent_bom:"
+msgid "Parent BOM"
+msgstr "Llista de materials superior"
+
+msgctxt "model:configurator.design,string:"
+msgid "Configurator Design"
+msgstr "Disseny"
+
+msgctxt "model:configurator.design.attribute,string:"
+msgid "Configurator Design Attribute"
+msgstr "Atribut de disseny"
+
+msgctxt "model:configurator.design.line,string:"
+msgid "Configurator Design Line"
+msgstr "Línia de disseny"
+
+msgctxt "model:configurator.jinja_template,string:"
+msgid "Configurator Jinja Template"
+msgstr "Plantilla Jinja"
+
+msgctxt "model:configurator.object,string:"
+msgid "Configurator Object"
+msgstr "Objecte creat"
+
+msgctxt "model:configurator.property,string:"
+msgid "Configurator Property"
+msgstr "Propietat"
+
+msgctxt "model:configurator.property.price_category,string:"
+msgid "Configurator Property Price Category"
+msgstr "Categoria de preu"
+
+msgctxt "model:configurator.property.quotation_category,string:"
+msgid "Configurator Property Quotation Category"
+msgstr "Categoria de preus"
+
+msgctxt "model:configurator.quotation.line,string:"
+msgid "Configurator Quotation Line"
+msgstr "Línia de pressupost del configurador"
+
+msgctxt "model:configurator.quotation.supplier,string:"
+msgid "Configurator Quotation Supplier"
+msgstr "Proveïdor del pressupost del configurador"
+
+msgctxt "model:jinja_template-jinja_template_macro,string:"
+msgid "Jinja Template - Jinja Template Macro"
+msgstr "Plantilla Jinja: macros de plantilla Jinja"
+
+msgctxt "model:product_supplier.ipnr,string:"
+msgid "Product Supplier Ipnr"
+msgstr "IPNR del proveïdor del producte"
